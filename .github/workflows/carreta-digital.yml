@@ -1,0 +1,46 @@
+name: Extrair dados da Carreta Digital
+
+on:
+  schedule:
+    - cron: "0 10 * * *"      # todo dia, 07h em Brasília
+  workflow_dispatch:           # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carreta-digital
+  cancel-in-progress: false
+
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Extrair (só agregados; não lê nome, CPF, telefone nem e-mail)
+        run: python extrator_carreta.py --live --saida dados/carreta-digital-bi.json
+
+      # Só faz commit se os dados mudaram. Se o extrator falhar (validação, token, formato do Looker),
+      # o job fica vermelho e o arquivo anterior é mantido.
+      - name: Publicar se houve mudança
+        run: |
+          if [ -n "$(git status --porcelain dados/carreta-digital-bi.json)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add dados/carreta-digital-bi.json
+            git commit -m "Carreta Digital: atualização dos dados"
+            git push
+          else
+            echo "Sem mudanças no arquivo."
+          fi
