@@ -1,0 +1,2455 @@
+{
+ "versao": 1,
+ "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
+ "ref": "16/11/2026",
+ "atualizado_em": "02/12/2026",
+ "extraido_em": "2026-12-02T10:11:54-03:00",
+ "hash": "3aeab322405720886bcc6727b5a6daf800178f612d21b729c4bc71627ce28d99",
+ "avisos": [
+  "por_recorte: \"consulta não encontrada no HAR: (('_n370939960_', 0), ('_2402073_', 2))\""
+ ],
+ "dados": {
+  "totais": {
+   "alunos_formados": 25496,
+   "alunos_distintos": 23482,
+   "estados": 10,
+   "municipios_bi": 34,
+   "escolas": 144,
+   "meta_alunos": 23500
+  },
+  "por_estado": [
+   [
+    "Maranhão",
+    5559
+   ],
+   [
+    "Mato Grosso do Sul",
+    4514
+   ],
+   [
+    "Pernambuco",
+    4030
+   ],
+   [
+    "Rio Grande do Sul",
+    3292
+   ],
+   [
+    "Roraima",
+    2956
+   ],
+   [
+    "Distrito Federal",
+    2786
+   ],
+   [
+    "Rio de Janeiro",
+    1474
+   ],
+   [
+    "Santa Catarina",
+    467
+   ],
+   [
+    "Paraíba",
+    353
+   ],
+   [
+    "Piauí",
+    65
+   ]
+  ],
+  "por_regiao": [
+   [
+    "Nordeste",
+    10007
+   ],
+   [
+    "Centro-Oeste",
+    7300
+   ],
+   [
+    "Sul",
+    3759
+   ],
+   [
+    "Norte",
+    2956
+   ],
+   [
+    "Sudeste",
+    1474
+   ]
+  ],
+  "por_curso": [
+   [
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    8562
+   ],
+   [
+    "Robótica",
+    6618
+   ],
+   [
+    "Manutenção de Celulares",
+    5544
+   ],
+   [
+    "Desenvolvimento de Jogos",
+    3638
+   ],
+   [
+    "Programação",
+    941
+   ],
+   [
+    "Impressão 3D",
+    129
+   ],
+   [
+    "Informática Básica",
+    63
+   ],
+   [
+    "Canva",
+    1
+   ]
+  ],
+  "distribuicao": [
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "CASA DE ISMAEL",
+    "Manutenção de Celulares",
+    54
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "CASA DE ISMAEL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    129
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "CASA DE ISMAEL",
+    "Robótica",
+    46
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "CEF 07",
+    "Manutenção de Celulares",
+    30
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "CEF 07",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    14
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "CEF 07",
+    "Robótica",
+    9
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "GISNO",
+    "Manutenção de Celulares",
+    35
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "GISNO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    70
+   ],
+   [
+    "Distrito Federal",
+    "Asa Norte",
+    "GISNO",
+    "Robótica",
+    24
+   ],
+   [
+    "Distrito Federal",
+    "Asa Sul",
+    "SETOR OESTE",
+    "Manutenção de Celulares",
+    91
+   ],
+   [
+    "Distrito Federal",
+    "Asa Sul",
+    "SETOR OESTE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    118
+   ],
+   [
+    "Distrito Federal",
+    "Ceilândia",
+    "BOMBEIRO MIRIM",
+    "Informática Básica",
+    42
+   ],
+   [
+    "Distrito Federal",
+    "Ceilândia",
+    "BOMBEIRO MIRIM",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    101
+   ],
+   [
+    "Distrito Federal",
+    "Ceilândia",
+    "CENTRO EDUCACIONAL 06",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    3
+   ],
+   [
+    "Distrito Federal",
+    "Ceilândia",
+    "CENTRO EDUCACIONAL 06",
+    "Programação",
+    11
+   ],
+   [
+    "Distrito Federal",
+    "Ceilândia",
+    "CENTRO EDUCACIONAL 06",
+    "Robótica",
+    178
+   ],
+   [
+    "Distrito Federal",
+    "Cruzeiro Novo",
+    "CEFAB",
+    "Manutenção de Celulares",
+    18
+   ],
+   [
+    "Distrito Federal",
+    "Cruzeiro Novo",
+    "CEFAB",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    54
+   ],
+   [
+    "Distrito Federal",
+    "Cruzeiro Novo",
+    "CEFAB",
+    "Robótica",
+    25
+   ],
+   [
+    "Distrito Federal",
+    "Itapoã",
+    "CED 01 ITAPÕA",
+    "Manutenção de Celulares",
+    32
+   ],
+   [
+    "Distrito Federal",
+    "Itapoã",
+    "CED 01 ITAPÕA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    36
+   ],
+   [
+    "Distrito Federal",
+    "Lago Norte",
+    "CEDLAN",
+    "Manutenção de Celulares",
+    62
+   ],
+   [
+    "Distrito Federal",
+    "Lago Norte",
+    "CEDLAN",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    50
+   ],
+   [
+    "Distrito Federal",
+    "Núcleo Bandeirante",
+    "URSO BRANCO",
+    "Manutenção de Celulares",
+    166
+   ],
+   [
+    "Distrito Federal",
+    "Núcleo Bandeirante",
+    "URSO BRANCO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    364
+   ],
+   [
+    "Distrito Federal",
+    "Recanto das Emas",
+    "CENTRO DE ENSINO FUNDAMENTAL 101",
+    "Manutenção de Celulares",
+    8
+   ],
+   [
+    "Distrito Federal",
+    "Recanto das Emas",
+    "CENTRO DE ENSINO FUNDAMENTAL 101",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    155
+   ],
+   [
+    "Distrito Federal",
+    "Setor Militar Urbano",
+    "BASE ADMINISTRATIVA DO QUARTEL GENERAL DO EXÉRCITO",
+    "Manutenção de Celulares",
+    85
+   ],
+   [
+    "Distrito Federal",
+    "Setor Militar Urbano",
+    "BASE ADMINISTRATIVA DO QUARTEL GENERAL DO EXÉRCITO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    83
+   ],
+   [
+    "Distrito Federal",
+    "Setor Militar Urbano",
+    "BASE ADMINISTRATIVA DO QUARTEL GENERAL DO EXÉRCITO",
+    "Robótica",
+    24
+   ],
+   [
+    "Distrito Federal",
+    "Sobradinho",
+    "CEF 04 DE SOBRADINHO",
+    "Informática Básica",
+    21
+   ],
+   [
+    "Distrito Federal",
+    "Sobradinho",
+    "CEF 04 DE SOBRADINHO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    165
+   ],
+   [
+    "Distrito Federal",
+    "Sobradinho",
+    "CEF 04 DE SOBRADINHO",
+    "Robótica",
+    43
+   ],
+   [
+    "Distrito Federal",
+    "Sobradinho",
+    "CEF 05 DE SOBRADINHO",
+    "Manutenção de Celulares",
+    86
+   ],
+   [
+    "Distrito Federal",
+    "Sobradinho",
+    "CEF 05 DE SOBRADINHO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    88
+   ],
+   [
+    "Distrito Federal",
+    "Sobradinho",
+    "CEF 05 DE SOBRADINHO",
+    "Robótica",
+    89
+   ],
+   [
+    "Distrito Federal",
+    "Vila Estrutural",
+    "CED 01 ESTRUTURAL",
+    "Manutenção de Celulares",
+    65
+   ],
+   [
+    "Distrito Federal",
+    "Vila Estrutural",
+    "CED 01 ESTRUTURAL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    112
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "ADOALDO GOMES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    30
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "ALEXANDRE COSTA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    27
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "COLÉGIO MILITAR 2 DE JULHO NAGIB BUZAR",
+    "Canva",
+    1
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "COLÉGIO MILITAR 2 DE JULHO NAGIB BUZAR",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    76
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "COLÉGIO MILITAR 2 DE JULHO NAGIB BUZAR",
+    "Robótica",
+    460
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "EM RENÊ BAYMA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    59
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "EM RENÊ BAYMA",
+    "Robótica",
+    27
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "GOVERNADOR ARCHER",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    33
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "GOVERNADOR ARCHER",
+    "Robótica",
+    27
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "HENRIQUE FIGUEIREDO",
+    "Robótica",
+    61
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "MUNDOCA ALVIM",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    32
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "MUNDOCA ALVIM",
+    "Robótica",
+    22
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "REMY ARCHER",
+    "Robótica",
+    31
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "ROBERTO FRANÇA",
+    "Robótica",
+    26
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "SARNEY COSTA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    64
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "SARNEY COSTA",
+    "Robótica",
+    52
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "TALMIR",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    30
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "UIM EVANGÉLICA ESTEVAM ÂNGELO DE SOUZA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    45
+   ],
+   [
+    "Maranhão",
+    "Codó",
+    "UIM EVANGÉLICA ESTEVAM ÂNGELO DE SOUZA",
+    "Robótica",
+    46
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "BANDEIRA TRIBUZZI",
+    "Robótica",
+    58
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "CMCB",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    24
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "CMCB",
+    "Robótica",
+    21
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "CMT JOÃO PAULO II",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    31
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "CMT JOÃO PAULO II",
+    "Robótica",
+    77
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "COMUNIDADE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    4
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "COMUNIDADE",
+    "Robótica",
+    45
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "DARCY RIBEIRO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    22
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "DARCY RIBEIRO",
+    "Robótica",
+    49
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "ESCOLA CORAÇÃO DE JESUS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    53
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "ESCOLA CORAÇÃO DE JESUS",
+    "Robótica",
+    34
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "JOÃO ALÍPIO",
+    "Robótica",
+    29
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "PADRE ANTÔNIO BOEING",
+    "Robótica",
+    3
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "SIMONE MACIEIRA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    17
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "TOMAZ DE AQUINO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    20
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "TOMAZ DE AQUINO",
+    "Robótica",
+    39
+   ],
+   [
+    "Maranhão",
+    "Santa Inês",
+    "VITORINO FREIRE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    28
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "BANDEIRA TRIBUZZI",
+    "Robótica",
+    12
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "BARBOSA DE GODÓIS",
+    "Robótica",
+    70
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "CURIÁ",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    27
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "CURIÁ",
+    "Robótica",
+    123
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "E.M RAIMUNDO ROCHA",
+    "Robótica",
+    51
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "EMEF OLAVO BILAC",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    6
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "EMEF OLAVO BILAC",
+    "Robótica",
+    50
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "ESTADO DO AMAZONAS",
+    "Robótica",
+    18
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "LICEU RIBAMARENSE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    58
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "LICEU RIBAMARENSE",
+    "Robótica",
+    50
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "LUÍS RÊGO",
+    "Robótica",
+    50
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "MATOS CARVALHO",
+    "Robótica",
+    27
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "RESIDENCIAL AMENDOEIRA",
+    "Robótica",
+    11
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "SÁ VIANA",
+    "Robótica",
+    19
+   ],
+   [
+    "Maranhão",
+    "São José de Ribamar",
+    "T. IDOSOS - UEMA",
+    "Robótica",
+    20
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "ARTUR CARVALHO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    59
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "ARTUR CARVALHO",
+    "Robótica",
+    41
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "BARBOSA DE GODÓIS",
+    "Robótica",
+    89
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "BARCELAR PORTELA",
+    "Robótica",
+    71
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "C.E.M. ALMIRANTE TAMANDARÉ",
+    "Robótica",
+    9
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CE JOÃO FRANCISCO LISBOA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    219
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CE JOÃO FRANCISCO LISBOA",
+    "Robótica",
+    212
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CEM RIBEIRO DO AMARAL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    32
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CENTRO EDUCA MAIS COELHO NETO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    28
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CENTRO EDUCA MAIS COELHO NETO",
+    "Robótica",
+    148
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CENTRO EDUCA MAIS CÔNEGO RIBAMAR CARVALHO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    205
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "CENTRO EDUCA MAIS CÔNEGO RIBAMAR CARVALHO",
+    "Robótica",
+    204
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "EDUCA MAIS MARGARIDA PIRES LEAL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    412
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "EDUCA MAIS MARGARIDA PIRES LEAL",
+    "Robótica",
+    8
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "EDUCANDARIO",
+    "Robótica",
+    16
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "EMEF GONÇALVES DIAS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    61
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "EMEF GONÇALVES DIAS",
+    "Robótica",
+    58
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "HENRIQUE DE LA ROQUE ALMEIDA",
+    "Robótica",
+    157
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "HUMBERTO DE CAMPOS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    29
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "I.P. SÃO LUIS COHAB",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    139
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "I.P. SÃO LUIS COHAB",
+    "Robótica",
+    210
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "MATOS CARVALHO",
+    "Robótica",
+    188
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "UEB ROSÁLIA FREIRE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    142
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "UEB ROSÁLIA FREIRE",
+    "Robótica",
+    89
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "UEB SÃO CRISTÓVÃO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    37
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "UEB SÃO CRISTÓVÃO",
+    "Robótica",
+    390
+   ],
+   [
+    "Maranhão",
+    "Timbiras",
+    "MUNDOCA ALVIM",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    10
+   ],
+   [
+    "Maranhão",
+    "Timbiras",
+    "MUNDOCA ALVIM",
+    "Robótica",
+    1
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA MUNICIPAL POLO INDÍGENA MBO'EROY GUARANI KAIOWA",
+    "Manutenção de Celulares",
+    51
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA MUNICIPAL POLO INDÍGENA MBO'EROY GUARANI KAIOWA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    56
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA MUNICIPAL POLO INDÍGENA MBO'EROY GUARANI KAIOWA",
+    "Robótica",
+    42
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA MUNICIPAL TUPÃ NANDEVA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    68
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA MUNICIPAL TUPÃ NANDEVA",
+    "Robótica",
+    94
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA NOVO HORIZONTE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    40
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Amambai",
+    "ESCOLA NOVO HORIZONTE",
+    "Robótica",
+    46
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "E.M INDIGENA POLO GENERAL RONDON",
+    "Manutenção de Celulares",
+    63
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "E.M INDIGENA POLO GENERAL RONDON",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    55
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "EM INDIGENA POLO FELICIANO PIO",
+    "Manutenção de Celulares",
+    28
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "EM INDIGENA POLO FELICIANO PIO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    28
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "ERSO GOMES",
+    "Manutenção de Celulares",
+    112
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "ERSO GOMES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    123
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "ESCOLA CAIC ANTONIO PACE",
+    "Manutenção de Celulares",
+    160
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "ESCOLA CAIC ANTONIO PACE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    163
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "ESCOLA MUNICIPAL VISCONDE TAUNAY",
+    "Manutenção de Celulares",
+    33
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Aquidauana",
+    "ESCOLA MUNICIPAL VISCONDE TAUNAY",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    29
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "EM PROFESSORA ARLENE MARQUES ALMEIDA",
+    "Desenvolvimento de Jogos",
+    95
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "EM PROFESSORA ARLENE MARQUES ALMEIDA",
+    "Manutenção de Celulares",
+    118
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "EM PROFESSORA ARLENE MARQUES ALMEIDA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    120
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "EM PROFESSORA ARLENE MARQUES ALMEIDA",
+    "Robótica",
+    233
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "EM. DR. EDUARDO OLIMPIO MACHADO",
+    "Desenvolvimento de Jogos",
+    403
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "EM. DR. EDUARDO OLIMPIO MACHADO",
+    "Robótica",
+    620
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "GOVERNO DO BRASIL NA RUA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    4
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "INSTITUTO MIRIM",
+    "Manutenção de Celulares",
+    136
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "INSTITUTO MIRIM",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    176
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "INSTITUTO MIRIM",
+    "Robótica",
+    120
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "SESC LAGEADO",
+    "Manutenção de Celulares",
+    89
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "SESC LAGEADO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    79
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Campo Grande",
+    "SESC LAGEADO",
+    "Robótica",
+    118
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Três Lagoas",
+    "EM JOAQUIM MARQUES DE SOUZA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    121
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Três Lagoas",
+    "EM JOAQUIM MARQUES DE SOUZA",
+    "Robótica",
+    153
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Três Lagoas",
+    "EM MARIA EULÁLIA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    158
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Três Lagoas",
+    "EM MARIA EULÁLIA",
+    "Robótica",
+    151
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Três Lagoas",
+    "EM PARQUE SÃO CARLOS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    242
+   ],
+   [
+    "Mato Grosso do Sul",
+    "Três Lagoas",
+    "EM PARQUE SÃO CARLOS",
+    "Robótica",
+    187
+   ],
+   [
+    "Paraíba",
+    "Barra de Santana",
+    "EMEB PROFESSORA MARIA SANTINA DA COSTA GONÇALVES",
+    "Manutenção de Celulares",
+    91
+   ],
+   [
+    "Paraíba",
+    "Barra de Santana",
+    "EMEB PROFESSORA MARIA SANTINA DA COSTA GONÇALVES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    93
+   ],
+   [
+    "Paraíba",
+    "Barra de Santana",
+    "EMEB PROFESSORA MARIA SANTINA DA COSTA GONÇALVES",
+    "Robótica",
+    74
+   ],
+   [
+    "Paraíba",
+    "Campina Grande",
+    "FEDERAÇÃO DAS INDUSTRIAS DO ESTADO DA PARAÍBA",
+    "Manutenção de Celulares",
+    30
+   ],
+   [
+    "Paraíba",
+    "Campina Grande",
+    "FEDERAÇÃO DAS INDUSTRIAS DO ESTADO DA PARAÍBA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    10
+   ],
+   [
+    "Paraíba",
+    "Campina Grande",
+    "FEDERAÇÃO DAS INDUSTRIAS DO ESTADO DA PARAÍBA",
+    "Robótica",
+    55
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "ALDEIA KARIRI XOCÓ",
+    "Manutenção de Celulares",
+    31
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "ALDEIA KARIRI XOCÓ",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    30
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "EREM ANTÔNIO CASSIMIRO",
+    "Desenvolvimento de Jogos",
+    181
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "EREM ANTÔNIO CASSIMIRO",
+    "Manutenção de Celulares",
+    8
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "EREM ANTÔNIO CASSIMIRO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    110
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "EREM ANTÔNIO CASSIMIRO",
+    "Programação",
+    7
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "EREM ANTÔNIO CASSIMIRO",
+    "Robótica",
+    89
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "ESCOLA MUNICIPAL NOSSA SENHORA RAINHA DOS ANJOS",
+    "Desenvolvimento de Jogos",
+    23
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "ESCOLA MUNICIPAL NOSSA SENHORA RAINHA DOS ANJOS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    32
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "ESCOLA MUNICIPAL NOSSA SENHORA RAINHA DOS ANJOS",
+    "Robótica",
+    52
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "IF SERTÃO PERNAMBUCANO",
+    "Desenvolvimento de Jogos",
+    6
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "IF SERTÃO PERNAMBUCANO",
+    "Manutenção de Celulares",
+    24
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "IF SERTÃO PERNAMBUCANO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    8
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "IF SERTÃO PERNAMBUCANO",
+    "Programação",
+    7
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "IF SERTÃO PERNAMBUCANO",
+    "Robótica",
+    6
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "SESI",
+    "Desenvolvimento de Jogos",
+    67
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "SESI",
+    "Impressão 3D",
+    8
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "SESI",
+    "Manutenção de Celulares",
+    55
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "SESI",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    44
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "SESI",
+    "Programação",
+    27
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "UNIVASF CAMPUS PETROLINA",
+    "Desenvolvimento de Jogos",
+    74
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "UNIVASF CAMPUS PETROLINA",
+    "Impressão 3D",
+    121
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "UNIVASF CAMPUS PETROLINA",
+    "Manutenção de Celulares",
+    68
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "UNIVASF CAMPUS PETROLINA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    33
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "UNIVASF CAMPUS PETROLINA",
+    "Programação",
+    83
+   ],
+   [
+    "Pernambuco",
+    "Petrolina",
+    "UNIVASF CAMPUS PETROLINA",
+    "Robótica",
+    43
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ ARIANO SUASSUNA",
+    "Manutenção de Celulares",
+    137
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ ARIANO SUASSUNA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    107
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ DOM HELDER",
+    "Manutenção de Celulares",
+    55
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ DOM HELDER",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    18
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ MIGUEL ARRAES",
+    "Manutenção de Celulares",
+    79
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ MIGUEL ARRAES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    12
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "COMPAZ MIGUEL ARRAES",
+    "Robótica",
+    28
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM ADERBAL JUREMA",
+    "Manutenção de Celulares",
+    158
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM ADERBAL JUREMA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    127
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM ALBERTO TORRES",
+    "Manutenção de Celulares",
+    230
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM ALBERTO TORRES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    160
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM CLOVIS BEVILAQUA",
+    "Manutenção de Celulares",
+    281
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM CLOVIS BEVILAQUA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    104
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM PAULO GUERRA",
+    "Manutenção de Celulares",
+    66
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM PAULO GUERRA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    128
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM PRES. CASTELO BRANCO",
+    "Manutenção de Celulares",
+    166
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM PRES. CASTELO BRANCO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    65
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM SIZENANDO SILVEIRA",
+    "Manutenção de Celulares",
+    266
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM SIZENANDO SILVEIRA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    99
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM SYLVIO RABELLO",
+    "Manutenção de Celulares",
+    152
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM SYLVIO RABELLO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    62
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM TRAJANO DE MENDONÇA",
+    "Manutenção de Celulares",
+    129
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "EREM TRAJANO DE MENDONÇA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    149
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "PAJUBÁ TECH",
+    "Manutenção de Celulares",
+    7
+   ],
+   [
+    "Pernambuco",
+    "Recife",
+    "PAJUBÁ TECH",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    8
+   ],
+   [
+    "Piauí",
+    "Teresina",
+    "GOVERNO DO BRASIL NA RUA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    31
+   ],
+   [
+    "Piauí",
+    "Teresina",
+    "GOVERNO DO BRASIL NA RUA",
+    "Robótica",
+    34
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "ANA NERI",
+    "Desenvolvimento de Jogos",
+    21
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "DOLORES GARCIA",
+    "Desenvolvimento de Jogos",
+    16
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF ARTHUR P. VARGAS",
+    "Desenvolvimento de Jogos",
+    20
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF ARTHUR P. VARGAS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    80
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF ARTHUR P. VARGAS",
+    "Programação",
+    1
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF ASSIS BRASIL",
+    "Desenvolvimento de Jogos",
+    18
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF ASSIS BRASIL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    22
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF BILINGUE PARA SURDOS VITÓRIA",
+    "Robótica",
+    5
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF CEARÁ",
+    "Desenvolvimento de Jogos",
+    21
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF CEARÁ",
+    "Manutenção de Celulares",
+    4
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF CEARÁ",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    81
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF CEARÁ",
+    "Programação",
+    1
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF CEARÁ",
+    "Robótica",
+    4
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF DAVID CANABARRO",
+    "Desenvolvimento de Jogos",
+    53
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF DAVID CANABARRO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    102
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF GONÇALVES DIAS",
+    "Desenvolvimento de Jogos",
+    38
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF GONÇALVES DIAS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    55
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF GONÇALVES DIAS",
+    "Robótica",
+    20
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF JOÃO PALMA DA SILVA",
+    "Desenvolvimento de Jogos",
+    37
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF JOÃO PALMA DA SILVA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    58
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF JOÃO PALMA DA SILVA",
+    "Robótica",
+    73
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF MAX ADOLFO ODERICH",
+    "Desenvolvimento de Jogos",
+    94
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF MAX ADOLFO ODERICH",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    58
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF MINISTRO R. CARLOS LUDWIG",
+    "Desenvolvimento de Jogos",
+    8
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF MINISTRO R. CARLOS LUDWIG",
+    "Manutenção de Celulares",
+    1
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF MINISTRO R. CARLOS LUDWIG",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    38
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF PROF. THIAGO WURTH",
+    "Desenvolvimento de Jogos",
+    54
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF PROF. THIAGO WURTH",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    167
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF PROF. THIAGO WURTH",
+    "Robótica",
+    53
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF PROFESSORA ODETTE YOLANDA OLIVEIRA FREITAS",
+    "Desenvolvimento de Jogos",
+    105
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF PROFESSORA ODETTE YOLANDA OLIVEIRA FREITAS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    85
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RIO DE JANEIRO",
+    "Desenvolvimento de Jogos",
+    128
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RIO DE JANEIRO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    75
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RIO GRANDE DO SUL",
+    "Desenvolvimento de Jogos",
+    21
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RIO GRANDE DO SUL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    23
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RUI CIRNE LIMA",
+    "Desenvolvimento de Jogos",
+    9
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RUI CIRNE LIMA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    10
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "EMEF RUI CIRNE LIMA",
+    "Robótica",
+    28
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "JOÃO PAULO I",
+    "Desenvolvimento de Jogos",
+    160
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "JOÃO PAULO I",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    103
+   ],
+   [
+    "Rio Grande do Sul",
+    "Canoas",
+    "WANDA ROCHA",
+    "Desenvolvimento de Jogos",
+    17
+   ],
+   [
+    "Rio Grande do Sul",
+    "Pelotas",
+    "EMEF FRANCISCO CARUCCIO",
+    "Manutenção de Celulares",
+    124
+   ],
+   [
+    "Rio Grande do Sul",
+    "Pelotas",
+    "EMEF FRANCISCO CARUCCIO",
+    "Programação",
+    141
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EEEF CEL. JUVÊNCIO LEMOS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    33
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EEEF EMILIO MALLET",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    27
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EEEM BIBIANO DE ALMEIDA",
+    "Desenvolvimento de Jogos",
+    23
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EEEM BIBIANO DE ALMEIDA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    72
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEB CARMEN REGINA TEIXEIRA BALDINO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    9
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF ADMAR CORRÊA",
+    "Desenvolvimento de Jogos",
+    12
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF ADMAR CORRÊA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    42
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF ANTÔNIO CARLOS LOPES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    13
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF BENTO GONÇALVES",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    52
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF CIPRIANO POA",
+    "Desenvolvimento de Jogos",
+    39
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF CIPRIANO POA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    12
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF CLEMENTE PINTO",
+    "Desenvolvimento de Jogos",
+    39
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF CORIOLANO",
+    "Desenvolvimento de Jogos",
+    16
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF CORIOLANO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    86
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF CRISTÓVÃO PEREIRA ABREU",
+    "Desenvolvimento de Jogos",
+    20
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF FRANCISCO CARUCCIO",
+    "Manutenção de Celulares",
+    59
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF FRANCISCO CARUCCIO",
+    "Programação",
+    57
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF FRANÇA PINTO",
+    "Desenvolvimento de Jogos",
+    60
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF FRANÇA PINTO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    91
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF HELENA SMALL",
+    "Desenvolvimento de Jogos",
+    48
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF HELENA SMALL",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    53
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF MARIA ANGELICA VILLANOVA LEAL CAMPELLO",
+    "Desenvolvimento de Jogos",
+    21
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF OLAVO BILAC",
+    "Desenvolvimento de Jogos",
+    27
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF OLAVO BILAC",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    21
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF RAMIZ GALVÃO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    10
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF SYLVIA CENTENO XAVIER",
+    "Desenvolvimento de Jogos",
+    21
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF VIRIATO CORRÊA",
+    "Desenvolvimento de Jogos",
+    27
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "EMEF VIRIATO CORRÊA",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    30
+   ],
+   [
+    "Rio Grande do Sul",
+    "Rio Grande",
+    "IEE JUVENAL MILLER",
+    "Desenvolvimento de Jogos",
+    40
+   ],
+   [
+    "Rio de Janeiro",
+    "Niterói",
+    "CEAM",
+    "Manutenção de Celulares",
+    11
+   ],
+   [
+    "Rio de Janeiro",
+    "Niterói",
+    "CEAM",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    2
+   ],
+   [
+    "Rio de Janeiro",
+    "Niterói",
+    "CEAM",
+    "Robótica",
+    2
+   ],
+   [
+    "Rio de Janeiro",
+    "Nova Iguaçu",
+    "EM MONTEIRO LOBATO",
+    "Desenvolvimento de Jogos",
+    114
+   ],
+   [
+    "Rio de Janeiro",
+    "Nova Iguaçu",
+    "EM MONTEIRO LOBATO",
+    "Manutenção de Celulares",
+    114
+   ],
+   [
+    "Rio de Janeiro",
+    "Nova Iguaçu",
+    "EM MONTEIRO LOBATO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    118
+   ],
+   [
+    "Rio de Janeiro",
+    "Nova Iguaçu",
+    "EM MONTEIRO LOBATO",
+    "Robótica",
+    118
+   ],
+   [
+    "Rio de Janeiro",
+    "Paracambi",
+    "COMUNIDADE",
+    "Manutenção de Celulares",
+    17
+   ],
+   [
+    "Rio de Janeiro",
+    "Paracambi",
+    "COMUNIDADE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    148
+   ],
+   [
+    "Rio de Janeiro",
+    "Paracambi",
+    "COMUNIDADE",
+    "Programação",
+    150
+   ],
+   [
+    "Rio de Janeiro",
+    "Paracambi",
+    "PRAÇA DO MIRO",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    80
+   ],
+   [
+    "Rio de Janeiro",
+    "Paracambi",
+    "PRAÇA DO MIRO",
+    "Programação",
+    63
+   ],
+   [
+    "Rio de Janeiro",
+    "Paracambi",
+    "PRAÇA DO MIRO",
+    "Robótica",
+    96
+   ],
+   [
+    "Rio de Janeiro",
+    "Queimados",
+    "EM ESCOLA METODISTA DE QUEIMADOS",
+    "Desenvolvimento de Jogos",
+    7
+   ],
+   [
+    "Rio de Janeiro",
+    "Queimados",
+    "EM ESCOLA METODISTA DE QUEIMADOS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    113
+   ],
+   [
+    "Rio de Janeiro",
+    "Queimados",
+    "EM ESCOLA METODISTA DE QUEIMADOS",
+    "Programação",
+    210
+   ],
+   [
+    "Rio de Janeiro",
+    "Queimados",
+    "EM ESCOLA METODISTA DE QUEIMADOS",
+    "Robótica",
+    111
+   ],
+   [
+    "Roraima",
+    "Boa Vista",
+    "COLÉGIO ESTADUAL MILITARIZADO DR. LUIZ RITTLER BRITO DE LUCENA",
+    "Desenvolvimento de Jogos",
+    943
+   ],
+   [
+    "Roraima",
+    "Boa Vista",
+    "COLÉGIO ESTADUAL MILITARIZADO DR. LUIZ RITTLER BRITO DE LUCENA",
+    "Manutenção de Celulares",
+    1062
+   ],
+   [
+    "Roraima",
+    "Boa Vista",
+    "ESCOLA ESTADUAL MONTEIRO LOBATO",
+    "Desenvolvimento de Jogos",
+    278
+   ],
+   [
+    "Roraima",
+    "Boa Vista",
+    "ESCOLA ESTADUAL MONTEIRO LOBATO",
+    "Manutenção de Celulares",
+    256
+   ],
+   [
+    "Roraima",
+    "Boa Vista",
+    "MARIA DAS DORES BRASIL",
+    "Desenvolvimento de Jogos",
+    161
+   ],
+   [
+    "Roraima",
+    "Boa Vista",
+    "MARIA DAS DORES BRASIL",
+    "Manutenção de Celulares",
+    256
+   ],
+   [
+    "Santa Catarina",
+    "Florianópolis",
+    "SAPIENS PARQUE",
+    "Desenvolvimento de Jogos",
+    73
+   ],
+   [
+    "Santa Catarina",
+    "Florianópolis",
+    "SAPIENS PARQUE",
+    "Manutenção de Celulares",
+    85
+   ],
+   [
+    "Santa Catarina",
+    "Florianópolis",
+    "SAPIENS PARQUE",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    100
+   ],
+   [
+    "Santa Catarina",
+    "Florianópolis",
+    "SAPIENS PARQUE",
+    "Programação",
+    183
+   ],
+   [
+    "Santa Catarina",
+    "Florianópolis",
+    "SAPIENS PARQUE",
+    "Robótica",
+    26
+   ]
+  ],
+  "por_sexo": [
+   [
+    "Masculino",
+    13502
+   ],
+   [
+    "Feminino",
+    11354
+   ],
+   [
+    "Prefiro não responder",
+    382
+   ],
+   [
+    "Não informado",
+    174
+   ],
+   [
+    "Outros",
+    1
+   ]
+  ],
+  "por_raca": [
+   [
+    "Parda",
+    11659
+   ],
+   [
+    "Branca",
+    7203
+   ],
+   [
+    "Preta",
+    3151
+   ],
+   [
+    "Prefiro não responder",
+    1360
+   ],
+   [
+    "Raça/Etnia Indígena",
+    881
+   ],
+   [
+    "Amarela",
+    532
+   ],
+   [
+    "Não informado",
+    174
+   ]
+  ],
+  "por_pcd": [
+   [
+    "Não",
+    17979
+   ],
+   [
+    "Prefiro não responder",
+    1562
+   ],
+   [
+    "Sim",
+    717
+   ],
+   [
+    "Não informado",
+    174
+   ]
+  ],
+  "por_serie": [
+   [
+    "1ºEM",
+    3738
+   ],
+   [
+    "2ºEM",
+    3229
+   ],
+   [
+    "3ºEM",
+    1432
+   ],
+   [
+    "5ºEF",
+    527
+   ],
+   [
+    "6ºEF",
+    2936
+   ],
+   [
+    "7ºEF",
+    3429
+   ],
+   [
+    "8ºEF",
+    3813
+   ],
+   [
+    "9ºEF",
+    3577
+   ],
+   [
+    "ES",
+    373
+   ],
+   [
+    "NFE",
+    814
+   ]
+  ],
+  "por_idade": [
+   [
+    "10",
+    371
+   ],
+   [
+    "11",
+    1679
+   ],
+   [
+    "12",
+    3162
+   ],
+   [
+    "13",
+    3468
+   ],
+   [
+    "14",
+    3485
+   ],
+   [
+    "15",
+    3376
+   ],
+   [
+    "16",
+    3668
+   ],
+   [
+    "17",
+    2046
+   ],
+   [
+    "18",
+    689
+   ]
+  ]
+ }
+}
