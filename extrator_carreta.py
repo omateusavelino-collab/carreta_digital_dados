@@ -19,7 +19,7 @@ Modos:
 Opções: --saida carreta-digital-bi.json
 Falha de forma visível (código 1) e NÃO sobrescreve o arquivo anterior se algo não bater.
 """
-import argparse, datetime, hashlib, json, os, sys
+import argparse, datetime, hashlib, json, os, sys, time
 
 REPORT_ID = "f5b94cad-8a10-4c0b-8b5b-cde3c97f0526"
 PAGE_ID = "82672593"
@@ -159,33 +159,77 @@ def corpo(dims, metrica, agg, linhas=50000):
                                                             "retryCount": 0, "originalRequestId": "%s_0_0" % ctx["componentId"]}}]}
 
 
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
+
+
 class FonteViva:
-    def __init__(self):
+    """Abre o painel público num Chromium, captura o token da sessão (x-rap-xsrf-token) e a configuração do relatório,
+    e depois repete as consultas de dados por HTTP. NÃO espera a rede ficar ociosa (o Looker nunca fica)."""
+
+    def __init__(self, tentativas=3):
         from playwright.sync_api import sync_playwright
         self._pw = sync_playwright().start()
-        self._br = self._pw.chromium.launch()
-        self.ctx = self._br.new_context(locale="pt-BR", timezone_id="America/Sao_Paulo")
-        pg = self.ctx.new_page()
-        self.token, self.url, respostas = None, None, []
+        self._br = None
+        ultimo = None
+        for n in range(1, tentativas + 1):
+            try:
+                self._conectar()
+                return
+            except Exception as e:  # noqa
+                ultimo = e
+                print("Tentativa %d/%d falhou: %s" % (n, tentativas, e), file=sys.stderr)
+                self._diagnostico()
+                self._fechar_navegador()
+        self.fechar()
+        raise RuntimeError("não consegui abrir o painel do Looker: %s" % ultimo)
+
+    def _conectar(self):
+        embed = os.environ.get("CARRETA_EMBED", EMBED)
+        exe = os.environ.get("CHROME_PATH")
+        args = {"executable_path": exe} if exe else {}
+        self._br = self._pw.chromium.launch(**args)
+        self.ctx = self._br.new_context(locale="pt-BR", timezone_id="America/Sao_Paulo", user_agent=UA,
+                                        viewport={"width": 1440, "height": 900})
+        pg = self.pg = self.ctx.new_page()
+        self.token = self.url = self.resp_report = None
+        self.rede = []                                   # só URL e status (sem conteúdo) para diagnóstico
 
         def ao_requisitar(r):
             if "batchedDataV2" in r.url and self.token is None:
-                self.token = r.headers.get("x-rap-xsrf-token")
-                self.url = r.url
+                t = r.headers.get("x-rap-xsrf-token")
+                if t:
+                    self.token, self.url = t, r.url
+
+        def ao_responder(r):
+            if "getReport" in r.url and self.resp_report is None and r.ok:
+                self.resp_report = r
+            if len(self.rede) < 60 and any(h in r.url for h in ("datastudio.google.com", "accounts.google.com", "consent")):
+                self.rede.append("%s %s" % (r.status, r.url[:110]))
 
         pg.on("request", ao_requisitar)
-        pg.on("response", lambda r: respostas.append(r) if "getReport" in r.url else None)
-        pg.goto(EMBED, wait_until="networkidle", timeout=120000)
-        pg.wait_for_timeout(5000)
+        pg.on("response", ao_responder)
+        pg.goto(embed, wait_until="domcontentloaded", timeout=60000)
+        fim = time.time() + 90
+        while time.time() < fim and not (self.token and self.resp_report):
+            pg.wait_for_timeout(500)
         if not self.token:
-            raise RuntimeError("não consegui o token de sessão do painel (o painel pode ter exigido login ou mudado)")
-        rep = [r for r in respostas if r.ok]
-        if not rep:
-            raise RuntimeError("getReport não respondeu")
-        rj = json_looker(rep[0].text())
+            raise RuntimeError("token de sessão não apareceu em 90 s (painel pode ter pedido login/consentimento ou mudado)")
+        if not self.resp_report:
+            raise RuntimeError("getReport não respondeu em 90 s")
+        rj = json_looker(self.resp_report.text())
         self.ref_ms = int(rj["reportConfig"]["shareable"]["modifiedDate"])
         self.meta = meta_do_relatorio(rj)
-        self.pg = pg
+
+    def _diagnostico(self):
+        """Imprime o estado da página SEM salvar captura de tela nem HTML (o painel pode exibir nomes de alunos)."""
+        try:
+            print("  url final : %s" % self.pg.url, file=sys.stderr)
+            print("  título    : %s" % self.pg.title(), file=sys.stderr)
+            print("  token     : %s | getReport: %s" % ("sim" if self.token else "não", "sim" if self.resp_report else "não"), file=sys.stderr)
+            for linha in self.rede[:30]:
+                print("  rede      : %s" % linha, file=sys.stderr)
+        except Exception as e:  # noqa
+            print("  (sem diagnóstico: %s)" % e, file=sys.stderr)
 
     def ref(self):
         return self.ref_ms, datetime.datetime.now(datetime.timezone.utc).isoformat()
@@ -201,9 +245,20 @@ class FonteViva:
             raise RuntimeError("resposta sem tabela em %s: %s" % (dims, json.dumps(sub)[:200]))
         return tabela(sub["dataset"]["tableDataset"])
 
+    def _fechar_navegador(self):
+        try:
+            if self._br:
+                self._br.close()
+        except Exception:  # noqa
+            pass
+        self._br = None
+
     def fechar(self):
-        self._br.close()
-        self._pw.stop()
+        self._fechar_navegador()
+        try:
+            self._pw.stop()
+        except Exception:  # noqa
+            pass
 
 
 # ----------------------------------------------------------------------------------------------------------------------
