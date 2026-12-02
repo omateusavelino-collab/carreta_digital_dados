@@ -3,8 +3,11 @@
 """
 Extrator do Painel de Monitoramento - Carreta Digital (Looker Studio, RBCIP)
 
-Gera `carreta-digital-bi.json` com SÓ DADOS AGREGADOS (totais por estado, região, curso, escola, sexo, raça, PCD, série, idade e recorte).
-NÃO consulta nem grava nenhum campo pessoal (nome, CPF, telefone, e-mail, data de nascimento, link do certificado).
+Gera `carreta-digital-bi.json` com SÓ DADOS AGREGADOS (totais por estado, região, curso, escola, sexo, raça, PCD, série e idade).
+NÃO grava nenhum campo pessoal (nome, CPF, telefone, e-mail, data de nascimento, link do certificado).
+
+Como funciona (modo --live): abre o painel público num Chromium (Playwright) e apenas OUVE as consultas que o próprio painel faz
+ao carregar (batchedDataV2). Não usa token, não repete consultas e não depende de login.
 
 Regras de data (definidas pela área):
   - ref           = data da última modificação do relatório no Looker (shareable.modifiedDate), em horário de Brasília.
@@ -15,7 +18,7 @@ Regras de data (definidas pela área):
 
 Modos:
   python extrator_carreta.py --har painel.har        # teste offline: lê um HAR salvo do painel (não acessa a internet)
-  python extrator_carreta.py --live                  # produção (GitHub Actions): abre o painel com Playwright e repete as consultas
+  python extrator_carreta.py --live                  # produção (GitHub Actions)
 Opções: --saida carreta-digital-bi.json
 Falha de forma visível (código 1) e NÃO sobrescreve o arquivo anterior se algo não bater.
 """
@@ -82,168 +85,187 @@ def meta_do_relatorio(rep):
     return None
 
 
-class FonteHar:
-    def __init__(self, caminho):
-        har = json.load(open(caminho, encoding="utf-8"))
-        self.entradas = har["log"]["entries"]
+class Indice:
+    """Guarda as respostas que o painel já fez (HAR ou captura ao vivo), indexadas pela forma da consulta."""
+
+    def __init__(self):
         self.indice = {}
         self.ref_ms = None
+        self.meta = None
         self.t0 = None
-        for e in self.entradas:
-            u = e["request"]["url"]
-            if "getReport" in u and self.ref_ms is None:
-                r = json_looker(e["response"]["content"]["text"])
-                self.ref_ms = int(r["reportConfig"]["shareable"]["modifiedDate"])
-                self.meta = meta_do_relatorio(r)
-                self.t0 = e["startedDateTime"]
-            if "batchedDataV2" not in u:
+        self.n_consultas = 0
+
+    def adicionar_relatorio(self, texto, quando=None):
+        r = json_looker(texto)
+        if self.ref_ms is None:
+            self.ref_ms = int(r["reportConfig"]["shareable"]["modifiedDate"])
+            self.meta = meta_do_relatorio(r)
+            self.t0 = quando
+
+    def adicionar_dados(self, corpo_req, texto_resp):
+        req = json.loads(corpo_req)["dataRequest"]
+        resp = json_looker(texto_resp)["dataResponse"]
+        for dr, rp in zip(req, resp):
+            ds = rp["dataSubset"][0].get("dataset")
+            if not ds or "tableDataset" not in ds:
                 continue
-            req = json.loads(e["request"]["postData"]["text"])["dataRequest"]
-            resp = json_looker(e["response"]["content"]["text"])["dataResponse"]
-            for dr, rp in zip(req, resp):
-                ds = rp["dataSubset"][0].get("dataset")
-                if not ds or "tableDataset" not in ds:
-                    continue
-                q = tuple((x["dataTransformation"]["sourceFieldName"], x["dataTransformation"].get("aggregation"))
-                          for x in dr["datasetSpec"]["queryFields"])
-                nf = len(dr["datasetSpec"].get("filters", []))
-                linhas = tabela(ds["tableDataset"])
-                atual = self.indice.get(q)
-                # prefere a resposta sem filtro e a mais completa
-                if atual is None or (nf, -len(linhas)) < (atual[0], -len(atual[1])):
-                    self.indice[q] = (nf, linhas)
+            q = tuple((x["dataTransformation"]["sourceFieldName"], x["dataTransformation"].get("aggregation"))
+                      for x in dr["datasetSpec"]["queryFields"])
+            nf = len(dr["datasetSpec"].get("filters", []))
+            linhas = tabela(ds["tableDataset"])
+            atual = self.indice.get(q)
+            # prefere a resposta com menos filtros e, depois, a mais completa
+            if atual is None or (nf, -len(linhas)) < (atual[0], -len(atual[1])):
+                self.indice[q] = (nf, linhas)
+            self.n_consultas += 1
 
     def ref(self):
         return self.ref_ms, self.t0
 
+    def chave(self, dims, metrica, agg):
+        for ch in (tuple((d, None) for d in dims) + ((metrica, agg),), tuple((d, 0) for d in dims) + ((metrica, agg),)):
+            if ch in self.indice:
+                return ch
+        return None
+
+    def tem(self, dims, metrica, agg):
+        return self.chave(dims, metrica, agg) is not None
+
     def consulta(self, dims, metrica, agg):
-        # a coluna de dimensão sem agregação aparece como (campo, None) ou (campo, 0) conforme o componente
-        for chave in [tuple((d, None) for d in dims) + ((metrica, agg),), tuple((d, 0) for d in dims) + ((metrica, agg),)]:
-            if chave in self.indice:
-                return self.indice[chave][1]
-        raise KeyError("consulta não encontrada no HAR: %s" % (chave,))
+        ch = self.chave(dims, metrica, agg)
+        if ch is None:
+            raise KeyError("consulta não capturada: %s + %s(%s)" % (dims, metrica, agg))
+        return self.indice[ch][1]
+
+
+# consultas OBRIGATÓRIAS (sem elas não há extração). As demais (sexo, raça, PCD, série, idade) são opcionais.
+OBRIGATORIAS = [([], NOME, CONTA), ([], NOME, CONTA_DISTINTO), ([], F["estado"], CONTA_DISTINTO), ([], F["municipio"], CONTA_DISTINTO),
+                ([], F["escola"], CONTA_DISTINTO), ([F["estado"]], NOME, CONTA), ([F["regiao"]], NOME, CONTA), ([F["curso"]], NOME, CONTA),
+                ([F["estado"], F["municipio"], F["escola"], F["curso"]], NOME, CONTA)]
+OPCIONAIS = [([F["sexo"]], NOME, CONTA), ([F["raca"]], NOME, CONTA), ([F["pcd"]], NOME, CONTA), ([F["serie"]], NOME, CONTA), ([F["idade"]], NOME, CONTA)]
+
+
+def faltando(ind, lista):
+    return [q for q in lista if not ind.tem(*q)]
 
 
 # ----------------------------------------------------------------------------------------------------------------------
-# transporte 2: ao vivo (Playwright abre o painel público, pega o token da sessão e repete as consultas)
+# transporte 1: HAR salvo (teste offline)
 # ----------------------------------------------------------------------------------------------------------------------
-def campo(i, fonte, agg=None, metrica=False):
-    q = {"name": "qt_x%02d" % i, "datasetNs": "d0", "tableNs": "t0", "dataTransformation": {"sourceFieldName": fonte}}
-    if agg is not None:
-        q["dataTransformation"]["aggregation"] = agg
-    if metrica:
-        q["resultTransformation"] = {"analyticalFunction": 0, "isRelativeToBase": False, "bypassCanvasFilters": False}
-    return q
+class FonteHar(Indice):
+    def __init__(self, caminho):
+        super().__init__()
+        har = json.load(open(caminho, encoding="utf-8"))
+        for e in har["log"]["entries"]:
+            u = e["request"]["url"]
+            try:
+                if "getReport" in u:
+                    self.adicionar_relatorio(e["response"]["content"]["text"], e["startedDateTime"])
+                elif "batchedDataV2" in u:
+                    self.adicionar_dados(e["request"]["postData"]["text"], e["response"]["content"]["text"])
+            except (KeyError, ValueError):
+                continue
 
 
-def corpo(dims, metrica, agg, linhas=50000):
-    kpi = not dims
-    qf = [campo(i, d) for i, d in enumerate(dims)] + [campo(len(dims), metrica, agg, True)]
-    ctx = {"reportId": REPORT_ID, "pageId": PAGE_ID, "mode": 1,
-           "componentId": "cd-rjGUf81ACt4" if kpi else "cd-h5p5eafu5d",
-           "displayType": "kpi-metric" if kpi else "simple-table"}
-    spec = {"dataset": [{"datasourceId": DATASOURCE, "revisionNumber": 0, "parameterOverrides": []}],
-            "queryFields": qf,
-            "sortData": [] if kpi else [{"sortColumn": qf[-1], "sortDir": 1}],
-            "includeRowsCount": True,
-            "relatedDimensionMask": {"addDisplay": False, "addUniqueId": False, "addLatLong": False},
-            "dsFilterOverrides": [], "filters": [], "features": [], "dateRanges": [], "contextNsCount": 1,
-            "dateRangeDimensions": [{"name": "qt_dr", "datasetNs": "d0", "tableNs": "t0",
-                                     "dataTransformation": {"sourceFieldName": F["periodo"]}}],
-            "calculatedField": [], "needGeocoding": False, "geoFieldMask": [], "multipleGeocodeFields": [],
-            "timezone": "America/Sao_Paulo"}
-    if not kpi:
-        spec["paginateInfo"] = {"startRow": 1, "rowsCount": linhas}
-    return {"dataRequest": [{"requestContext": {"reportContext": ctx, "requestMode": 0}, "datasetSpec": spec,
-                             "role": "main", "retryHints": {"useClientControlledRetry": True, "isLastRetry": False,
-                                                            "retryCount": 0, "originalRequestId": "%s_0_0" % ctx["componentId"]}}]}
-
-
+# ----------------------------------------------------------------------------------------------------------------------
+# transporte 2: ao vivo. Playwright abre o painel público e ouve as consultas que o PRÓPRIO painel faz ao carregar.
+# (sem token, sem repetir consultas, sem esperar "rede ociosa": o Looker mantém conexões abertas para sempre)
+# ----------------------------------------------------------------------------------------------------------------------
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
 
 
-class FonteViva:
-    """Abre o painel público num Chromium, captura o token da sessão (x-rap-xsrf-token) e a configuração do relatório,
-    e depois repete as consultas de dados por HTTP. NÃO espera a rede ficar ociosa (o Looker nunca fica)."""
-
-    def __init__(self, tentativas=3):
+class FonteViva(Indice):
+    def __init__(self, tentativas=3, limite_s=120):
+        super().__init__()
         from playwright.sync_api import sync_playwright
+        self.limite_s = limite_s
         self._pw = sync_playwright().start()
         self._br = None
         ultimo = None
         for n in range(1, tentativas + 1):
             try:
-                self._conectar()
+                self._capturar()
+                self._fechar_navegador()
                 return
             except Exception as e:  # noqa
                 ultimo = e
                 print("Tentativa %d/%d falhou: %s" % (n, tentativas, e), file=sys.stderr)
                 self._diagnostico()
                 self._fechar_navegador()
+                self.indice, self.ref_ms, self.meta, self.n_consultas = {}, None, None, 0
         self.fechar()
-        raise RuntimeError("não consegui abrir o painel do Looker: %s" % ultimo)
+        raise RuntimeError("não consegui ler o painel do Looker: %s" % ultimo)
 
-    def _conectar(self):
+    def _capturar(self):
         embed = os.environ.get("CARRETA_EMBED", EMBED)
         exe = os.environ.get("CHROME_PATH")
-        args = {"executable_path": exe} if exe else {}
-        self._br = self._pw.chromium.launch(**args)
-        self.ctx = self._br.new_context(locale="pt-BR", timezone_id="America/Sao_Paulo", user_agent=UA,
-                                        viewport={"width": 1440, "height": 900})
-        pg = self.pg = self.ctx.new_page()
-        self.token = self.url = self.resp_report = None
-        self.rede = []                                   # só URL e status (sem conteúdo) para diagnóstico
+        kw = {"executable_path": exe} if exe else {}
+        if os.environ.get("CHROME_NO_SANDBOX"):
+            kw["args"] = ["--no-sandbox"]
+        self._br = self._pw.chromium.launch(**kw)
+        # viewport alto: garante que todos os componentes do painel apareçam e disparem suas consultas
+        ctx = self._br.new_context(locale="pt-BR", timezone_id="America/Sao_Paulo", user_agent=UA, viewport={"width": 1600, "height": 2600})
+        self.pg = pg = ctx.new_page()
+        self._respostas, self._rede = [], []
+        self._rel_pendente = []
 
-        def ao_requisitar(r):
-            if "batchedDataV2" in r.url and self.token is None:
-                t = r.headers.get("x-rap-xsrf-token")
-                if t:
-                    self.token, self.url = t, r.url
+        def ao_responder(r):  # só guarda; o conteúdo é lido no laço principal (não bloqueia dentro do evento)
+            u = r.url
+            if "batchedDataV2" in u:
+                self._respostas.append(r)
+            elif "getReport" in u:
+                self._rel_pendente.append(r)
+            if len(self._rede) < 40 and ("datastudio.google.com" in u or "accounts.google.com" in u or "consent" in u):
+                self._rede.append("%s %s" % (r.status, u[:110]))
 
-        def ao_responder(r):
-            if "getReport" in r.url and self.resp_report is None and r.ok:
-                self.resp_report = r
-            if len(self.rede) < 60 and any(h in r.url for h in ("datastudio.google.com", "accounts.google.com", "consent")):
-                self.rede.append("%s %s" % (r.status, r.url[:110]))
-
-        pg.on("request", ao_requisitar)
         pg.on("response", ao_responder)
         pg.goto(embed, wait_until="domcontentloaded", timeout=60000)
-        fim = time.time() + 90
-        while time.time() < fim and not (self.token and self.resp_report):
-            pg.wait_for_timeout(500)
-        if not self.token:
-            raise RuntimeError("token de sessão não apareceu em 90 s (painel pode ter pedido login/consentimento ou mudado)")
-        if not self.resp_report:
-            raise RuntimeError("getReport não respondeu em 90 s")
-        rj = json_looker(self.resp_report.text())
-        self.ref_ms = int(rj["reportConfig"]["shareable"]["modifiedDate"])
-        self.meta = meta_do_relatorio(rj)
+        inicio = time.time()
+        quietos = 0
+        feitas = 0
+        while time.time() - inicio < self.limite_s:
+            pg.wait_for_timeout(1000)
+            for r in self._rel_pendente[:]:
+                self._rel_pendente.remove(r)
+                try:
+                    self.adicionar_relatorio(r.text(), datetime.datetime.now(datetime.timezone.utc).isoformat())
+                except Exception as e:  # noqa
+                    print("  getReport ilegível: %s" % e, file=sys.stderr)
+            novas = self._respostas[feitas:]
+            for r in novas:
+                feitas += 1
+                try:
+                    if r.ok:
+                        self.adicionar_dados(r.request.post_data or "", r.text())
+                except Exception as e:  # noqa
+                    print("  resposta ignorada: %s" % str(e)[:120], file=sys.stderr)
+            completo = self.ref_ms is not None and not faltando(self, OBRIGATORIAS)
+            if completo:
+                # as opcionais (sexo, raça etc.) chegam junto; dá uns segundos de folga se ainda faltam
+                quietos = quietos + 1 if not novas else 0
+                if not faltando(self, OPCIONAIS) or quietos >= 6:
+                    break
+        if self.ref_ms is None:
+            raise RuntimeError("getReport não foi capturado em %d s" % self.limite_s)
+        falta = faltando(self, OBRIGATORIAS)
+        if falta:
+            raise RuntimeError("faltam %d consultas obrigatórias após %d s (capturadas: %d)" % (len(falta), self.limite_s, self.n_consultas))
 
     def _diagnostico(self):
         """Imprime o estado da página SEM salvar captura de tela nem HTML (o painel pode exibir nomes de alunos)."""
         try:
             print("  url final : %s" % self.pg.url, file=sys.stderr)
             print("  título    : %s" % self.pg.title(), file=sys.stderr)
-            print("  token     : %s | getReport: %s" % ("sim" if self.token else "não", "sim" if self.resp_report else "não"), file=sys.stderr)
-            for linha in self.rede[:30]:
+            print("  getReport : %s | consultas de dados capturadas: %d (de %d respostas batchedDataV2)" % (
+                "sim" if self.ref_ms else "não", self.n_consultas, len(self._respostas)), file=sys.stderr)
+            print("  faltam obrigatórias: %d" % len(faltando(self, OBRIGATORIAS)), file=sys.stderr)
+            for linha in self._rede[:25]:
                 print("  rede      : %s" % linha, file=sys.stderr)
         except Exception as e:  # noqa
             print("  (sem diagnóstico: %s)" % e, file=sys.stderr)
 
     def ref(self):
         return self.ref_ms, datetime.datetime.now(datetime.timezone.utc).isoformat()
-
-    def consulta(self, dims, metrica, agg):
-        h = {"content-type": "application/json", "x-rap-xsrf-token": self.token,
-             "origin": "https://datastudio.google.com", "referer": EMBED, "accept": "application/json, text/plain, */*"}
-        r = self.ctx.request.post(self.url, headers=h, data=json.dumps(corpo(dims, metrica, agg)))
-        if not r.ok:
-            raise RuntimeError("HTTP %s em %s" % (r.status, dims))
-        sub = json_looker(r.text())["dataResponse"][0]["dataSubset"][0]
-        if "dataset" not in sub or "tableDataset" not in sub["dataset"]:
-            raise RuntimeError("resposta sem tabela em %s: %s" % (dims, json.dumps(sub)[:200]))
-        return tabela(sub["dataset"]["tableDataset"])
 
     def _fechar_navegador(self):
         try:
@@ -301,8 +323,7 @@ def extrair(fonte, opc_falha_soft):
         key=lambda x: (x[0], x[1], x[2], x[3]))
     # gráficos opcionais: se um falhar no modo vivo, avisa mas não derruba (os totais acima são obrigatórios)
     avisos = []
-    for chave, dim in (("por_sexo", "sexo"), ("por_raca", "raca"), ("por_pcd", "pcd"), ("por_serie", "serie"), ("por_idade", "idade"),
-                       ("por_recorte", "recorte")):
+    for chave, dim in (("por_sexo", "sexo"), ("por_raca", "raca"), ("por_pcd", "pcd"), ("por_serie", "serie"), ("por_idade", "idade")):
         try:
             d[chave] = por_categoria(c([F[dim]], NOME, CONTA), ordenar_por_nome=(dim in ("idade", "serie")),
                                      juntar_fora_do_padrao=SEXO_PADRAO if dim == "sexo" else None)
