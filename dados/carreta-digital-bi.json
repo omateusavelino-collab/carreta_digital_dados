@@ -1,17 +1,17 @@
 {
  "versao": 1,
  "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
- "ref": "16/11/2026",
- "atualizado_em": "02/12/2026",
- "extraido_em": "2026-12-02T10:11:54-03:00",
- "hash": "3aeab322405720886bcc6727b5a6daf800178f612d21b729c4bc71627ce28d99",
+ "ref": "03/12/2026",
+ "atualizado_em": "04/12/2026",
+ "extraido_em": "2026-12-04T04:02:47-03:00",
+ "hash": "2204daff9014a8823096db2e5cd788ae51ece28ddd9e0061d3d1322d12b051d0",
  "avisos": [
-  "por_recorte: \"consulta não encontrada no HAR: (('_n370939960_', 0), ('_2402073_', 2))\""
+  "por_idade: 'int' object has no attribute 'replace'"
  ],
  "dados": {
   "totais": {
    "alunos_formados": 25496,
-   "alunos_distintos": 23482,
+   "alunos_distintos": 23437,
    "estados": 10,
    "municipios_bi": 34,
    "escolas": 144,
@@ -2313,14 +2313,6 @@
    [
     "Prefiro não responder",
     382
-   ],
-   [
-    "Não informado",
-    174
-   ],
-   [
-    "Outros",
-    1
    ]
   ],
   "por_raca": [
@@ -2347,10 +2339,6 @@
    [
     "Amarela",
     532
-   ],
-   [
-    "Não informado",
-    174
    ]
   ],
   "por_pcd": [
@@ -2365,90 +2353,48 @@
    [
     "Sim",
     717
-   ],
-   [
-    "Não informado",
-    174
    ]
   ],
   "por_serie": [
    [
     "1ºEM",
-    3738
+    3779
    ],
    [
     "2ºEM",
-    3229
+    3394
    ],
    [
     "3ºEM",
-    1432
+    1440
    ],
    [
     "5ºEF",
-    527
+    531
    ],
    [
     "6ºEF",
-    2936
+    2644
    ],
    [
     "7ºEF",
-    3429
+    3471
    ],
    [
     "8ºEF",
-    3813
+    3834
    ],
    [
     "9ºEF",
-    3577
+    3590
    ],
    [
     "ES",
-    373
+    406
    ],
    [
     "NFE",
-    814
-   ]
-  ],
-  "por_idade": [
-   [
-    "10",
-    371
-   ],
-   [
-    "11",
-    1679
-   ],
-   [
-    "12",
-    3162
-   ],
-   [
-    "13",
-    3468
-   ],
-   [
-    "14",
-    3485
-   ],
-   [
-    "15",
-    3376
-   ],
-   [
-    "16",
-    3668
-   ],
-   [
-    "17",
-    2046
-   ],
-   [
-    "18",
-    689
+    830
    ]
   ]
  }
