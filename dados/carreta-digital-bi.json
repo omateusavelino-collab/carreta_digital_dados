@@ -2,33 +2,33 @@
  "versao": 1,
  "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
  "ref": "03/12/2026",
- "atualizado_em": "04/12/2026",
- "extraido_em": "2026-12-04T04:02:47-03:00",
- "hash": "2204daff9014a8823096db2e5cd788ae51ece28ddd9e0061d3d1322d12b051d0",
+ "atualizado_em": "07/12/2026",
+ "extraido_em": "2026-12-07T20:28:49-03:00",
+ "hash": "de1ad84af7b2415c1fe576f3b13e87ef8cd550a13dbcbb53b6f5549b9e49947e",
  "avisos": [
   "por_idade: 'int' object has no attribute 'replace'"
  ],
  "dados": {
   "totais": {
-   "alunos_formados": 25496,
+   "alunos_formados": 25477,
    "alunos_distintos": 23437,
    "estados": 10,
    "municipios_bi": 34,
-   "escolas": 144,
+   "escolas": 145,
    "meta_alunos": 23500
   },
   "por_estado": [
    [
     "Maranhão",
-    5559
+    5556
    ],
    [
     "Mato Grosso do Sul",
-    4514
+    4510
    ],
    [
     "Pernambuco",
-    4030
+    4029
    ],
    [
     "Rio Grande do Sul",
@@ -36,19 +36,19 @@
    ],
    [
     "Roraima",
-    2956
+    2955
    ],
    [
     "Distrito Federal",
-    2786
+    2784
    ],
    [
     "Rio de Janeiro",
-    1474
+    1469
    ],
    [
     "Santa Catarina",
-    467
+    464
    ],
    [
     "Paraíba",
@@ -62,45 +62,45 @@
   "por_regiao": [
    [
     "Nordeste",
-    10007
+    10003
    ],
    [
     "Centro-Oeste",
-    7300
+    7294
    ],
    [
     "Sul",
-    3759
+    3756
    ],
    [
     "Norte",
-    2956
+    2955
    ],
    [
     "Sudeste",
-    1474
+    1469
    ]
   ],
   "por_curso": [
    [
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    8562
+    8559
    ],
    [
     "Robótica",
-    6618
+    6612
    ],
    [
     "Manutenção de Celulares",
-    5544
+    5540
    ],
    [
     "Desenvolvimento de Jogos",
-    3638
+    3635
    ],
    [
     "Programação",
-    941
+    938
    ],
    [
     "Impressão 3D",
@@ -254,14 +254,14 @@
     "Itapoã",
     "CED 01 ITAPÕA",
     "Manutenção de Celulares",
-    32
+    31
    ],
    [
     "Distrito Federal",
     "Itapoã",
     "CED 01 ITAPÕA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    36
+    35
    ],
    [
     "Distrito Federal",
@@ -455,20 +455,6 @@
    [
     "Maranhão",
     "Codó",
-    "MUNDOCA ALVIM",
-    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    32
-   ],
-   [
-    "Maranhão",
-    "Codó",
-    "MUNDOCA ALVIM",
-    "Robótica",
-    22
-   ],
-   [
-    "Maranhão",
-    "Codó",
     "REMY ARCHER",
     "Robótica",
     31
@@ -644,13 +630,6 @@
    [
     "Maranhão",
     "São José de Ribamar",
-    "BARBOSA DE GODÓIS",
-    "Robótica",
-    70
-   ],
-   [
-    "Maranhão",
-    "São José de Ribamar",
     "CURIÁ",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
     27
@@ -660,7 +639,7 @@
     "São José de Ribamar",
     "CURIÁ",
     "Robótica",
-    123
+    121
    ],
    [
     "Maranhão",
@@ -714,13 +693,6 @@
    [
     "Maranhão",
     "São José de Ribamar",
-    "MATOS CARVALHO",
-    "Robótica",
-    27
-   ],
-   [
-    "Maranhão",
-    "São José de Ribamar",
     "RESIDENCIAL AMENDOEIRA",
     "Robótica",
     11
@@ -730,7 +702,7 @@
     "São José de Ribamar",
     "SÁ VIANA",
     "Robótica",
-    19
+    18
    ],
    [
     "Maranhão",
@@ -758,7 +730,7 @@
     "São Luís",
     "BARBOSA DE GODÓIS",
     "Robótica",
-    89
+    159
    ],
    [
     "Maranhão",
@@ -847,20 +819,6 @@
    [
     "Maranhão",
     "São Luís",
-    "EMEF GONÇALVES DIAS",
-    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    61
-   ],
-   [
-    "Maranhão",
-    "São Luís",
-    "EMEF GONÇALVES DIAS",
-    "Robótica",
-    58
-   ],
-   [
-    "Maranhão",
-    "São Luís",
     "HENRIQUE DE LA ROQUE ALMEIDA",
     "Robótica",
     157
@@ -891,7 +849,21 @@
     "São Luís",
     "MATOS CARVALHO",
     "Robótica",
-    188
+    215
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "UEB GONÇALVES DIAS",
+    "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
+    61
+   ],
+   [
+    "Maranhão",
+    "São Luís",
+    "UEB GONÇALVES DIAS",
+    "Robótica",
+    58
    ],
    [
     "Maranhão",
@@ -926,14 +898,14 @@
     "Timbiras",
     "MUNDOCA ALVIM",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    10
+    42
    ],
    [
     "Maranhão",
     "Timbiras",
     "MUNDOCA ALVIM",
     "Robótica",
-    1
+    23
    ],
    [
     "Mato Grosso do Sul",
@@ -1087,14 +1059,14 @@
     "Campo Grande",
     "EM. DR. EDUARDO OLIMPIO MACHADO",
     "Desenvolvimento de Jogos",
-    403
+    402
    ],
    [
     "Mato Grosso do Sul",
     "Campo Grande",
     "EM. DR. EDUARDO OLIMPIO MACHADO",
     "Robótica",
-    620
+    617
    ],
    [
     "Mato Grosso do Sul",
@@ -1570,7 +1542,7 @@
     "Recife",
     "EREM TRAJANO DE MENDONÇA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    149
+    148
    ],
    [
     "Pernambuco",
@@ -1892,14 +1864,14 @@
     "Pelotas",
     "EMEF FRANCISCO CARUCCIO",
     "Manutenção de Celulares",
-    124
+    183
    ],
    [
     "Rio Grande do Sul",
     "Pelotas",
     "EMEF FRANCISCO CARUCCIO",
     "Programação",
-    141
+    198
    ],
    [
     "Rio Grande do Sul",
@@ -2009,20 +1981,6 @@
    [
     "Rio Grande do Sul",
     "Rio Grande",
-    "EMEF FRANCISCO CARUCCIO",
-    "Manutenção de Celulares",
-    59
-   ],
-   [
-    "Rio Grande do Sul",
-    "Rio Grande",
-    "EMEF FRANCISCO CARUCCIO",
-    "Programação",
-    57
-   ],
-   [
-    "Rio Grande do Sul",
-    "Rio Grande",
     "EMEF FRANÇA PINTO",
     "Desenvolvimento de Jogos",
     60
@@ -2109,7 +2067,7 @@
     "Niterói",
     "CEAM",
     "Manutenção de Celulares",
-    11
+    8
    ],
    [
     "Rio de Janeiro",
@@ -2214,7 +2172,7 @@
     "Queimados",
     "EM ESCOLA METODISTA DE QUEIMADOS",
     "Programação",
-    210
+    208
    ],
    [
     "Rio de Janeiro",
@@ -2228,7 +2186,7 @@
     "Boa Vista",
     "COLÉGIO ESTADUAL MILITARIZADO DR. LUIZ RITTLER BRITO DE LUCENA",
     "Desenvolvimento de Jogos",
-    943
+    942
    ],
    [
     "Roraima",
@@ -2270,7 +2228,7 @@
     "Florianópolis",
     "SAPIENS PARQUE",
     "Desenvolvimento de Jogos",
-    73
+    72
    ],
    [
     "Santa Catarina",
@@ -2284,14 +2242,14 @@
     "Florianópolis",
     "SAPIENS PARQUE",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    100
+    99
    ],
    [
     "Santa Catarina",
     "Florianópolis",
     "SAPIENS PARQUE",
     "Programação",
-    183
+    182
    ],
    [
     "Santa Catarina",
@@ -2304,33 +2262,33 @@
   "por_sexo": [
    [
     "Masculino",
-    13502
+    13491
    ],
    [
     "Feminino",
-    11354
+    11348
    ],
    [
     "Prefiro não responder",
-    382
+    380
    ]
   ],
   "por_raca": [
    [
     "Parda",
-    11659
+    11653
    ],
    [
     "Branca",
-    7203
+    7195
    ],
    [
     "Preta",
-    3151
+    3148
    ],
    [
     "Prefiro não responder",
-    1360
+    1358
    ],
    [
     "Raça/Etnia Indígena",
@@ -2344,29 +2302,29 @@
   "por_pcd": [
    [
     "Não",
-    17979
+    17966
    ],
    [
     "Prefiro não responder",
-    1562
+    1560
    ],
    [
     "Sim",
-    717
+    716
    ]
   ],
   "por_serie": [
    [
     "1ºEM",
-    3779
+    3777
    ],
    [
     "2ºEM",
-    3394
+    3393
    ],
    [
     "3ºEM",
-    1440
+    1439
    ],
    [
     "5ºEF",
@@ -2374,7 +2332,7 @@
    ],
    [
     "6ºEF",
-    2644
+    2640
    ],
    [
     "7ºEF",
@@ -2382,11 +2340,11 @@
    ],
    [
     "8ºEF",
-    3834
+    3831
    ],
    [
     "9ºEF",
-    3590
+    3586
    ],
    [
     "ES",
@@ -2394,7 +2352,7 @@
    ],
    [
     "NFE",
-    830
+    827
    ]
   ]
  }
