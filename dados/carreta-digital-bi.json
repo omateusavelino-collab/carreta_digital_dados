@@ -2,15 +2,15 @@
  "versao": 1,
  "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
  "ref": "03/12/2026",
- "atualizado_em": "07/12/2026",
- "extraido_em": "2026-12-07T20:28:49-03:00",
- "hash": "de1ad84af7b2415c1fe576f3b13e87ef8cd550a13dbcbb53b6f5549b9e49947e",
+ "atualizado_em": "08/12/2026",
+ "extraido_em": "2026-12-08T18:39:45-03:00",
+ "hash": "01beee122969bf9d6d34fc156f2c7b8eb195f6b534aaf4319d7e1feea49edc61",
  "avisos": [
   "por_idade: 'int' object has no attribute 'replace'"
  ],
  "dados": {
   "totais": {
-   "alunos_formados": 25477,
+   "alunos_formados": 25440,
    "alunos_distintos": 23437,
    "estados": 10,
    "municipios_bi": 34,
@@ -20,7 +20,7 @@
   "por_estado": [
    [
     "Maranhão",
-    5556
+    5543
    ],
    [
     "Mato Grosso do Sul",
@@ -36,15 +36,15 @@
    ],
    [
     "Roraima",
-    2955
+    2954
    ],
    [
     "Distrito Federal",
-    2784
+    2779
    ],
    [
     "Rio de Janeiro",
-    1469
+    1452
    ],
    [
     "Santa Catarina",
@@ -52,7 +52,7 @@
    ],
    [
     "Paraíba",
-    353
+    352
    ],
    [
     "Piauí",
@@ -62,11 +62,11 @@
   "por_regiao": [
    [
     "Nordeste",
-    10003
+    9989
    ],
    [
     "Centro-Oeste",
-    7294
+    7289
    ],
    [
     "Sul",
@@ -74,33 +74,33 @@
    ],
    [
     "Norte",
-    2955
+    2954
    ],
    [
     "Sudeste",
-    1469
+    1452
    ]
   ],
   "por_curso": [
    [
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    8559
+    8542
    ],
    [
     "Robótica",
-    6612
+    6611
    ],
    [
     "Manutenção de Celulares",
-    5540
+    5538
    ],
    [
     "Desenvolvimento de Jogos",
-    3635
+    3634
    ],
    [
     "Programação",
-    938
+    922
    ],
    [
     "Impressão 3D",
@@ -121,14 +121,14 @@
     "Asa Norte",
     "CASA DE ISMAEL",
     "Manutenção de Celulares",
-    54
+    53
    ],
    [
     "Distrito Federal",
     "Asa Norte",
     "CASA DE ISMAEL",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    129
+    127
    ],
    [
     "Distrito Federal",
@@ -191,7 +191,7 @@
     "Asa Sul",
     "SETOR OESTE",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    118
+    116
    ],
    [
     "Distrito Federal",
@@ -835,14 +835,14 @@
     "São Luís",
     "I.P. SÃO LUIS COHAB",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    139
+    127
    ],
    [
     "Maranhão",
     "São Luís",
     "I.P. SÃO LUIS COHAB",
     "Robótica",
-    210
+    209
    ],
    [
     "Maranhão",
@@ -1164,7 +1164,7 @@
     "Barra de Santana",
     "EMEB PROFESSORA MARIA SANTINA DA COSTA GONÇALVES",
     "Manutenção de Celulares",
-    91
+    90
    ],
    [
     "Paraíba",
@@ -2074,7 +2074,7 @@
     "Niterói",
     "CEAM",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    2
+    1
    ],
    [
     "Rio de Janeiro",
@@ -2144,7 +2144,7 @@
     "Paracambi",
     "PRAÇA DO MIRO",
     "Programação",
-    63
+    47
    ],
    [
     "Rio de Janeiro",
@@ -2200,7 +2200,7 @@
     "Boa Vista",
     "ESCOLA ESTADUAL MONTEIRO LOBATO",
     "Desenvolvimento de Jogos",
-    278
+    277
    ],
    [
     "Roraima",
@@ -2262,33 +2262,33 @@
   "por_sexo": [
    [
     "Masculino",
-    13491
+    13465
    ],
    [
     "Feminino",
-    11348
+    11338
    ],
    [
     "Prefiro não responder",
-    380
+    379
    ]
   ],
   "por_raca": [
    [
     "Parda",
-    11653
+    11644
    ],
    [
     "Branca",
-    7195
+    7183
    ],
    [
     "Preta",
-    3148
+    3138
    ],
    [
     "Prefiro não responder",
-    1358
+    1354
    ],
    [
     "Raça/Etnia Indígena",
@@ -2302,37 +2302,37 @@
   "por_pcd": [
    [
     "Não",
-    17966
+    17942
    ],
    [
     "Prefiro não responder",
-    1560
+    1553
    ],
    [
     "Sim",
-    716
+    715
    ]
   ],
   "por_serie": [
    [
     "1ºEM",
-    3777
+    3767
    ],
    [
     "2ºEM",
-    3393
+    3390
    ],
    [
     "3ºEM",
-    1439
+    1438
    ],
    [
     "5ºEF",
-    531
+    530
    ],
    [
     "6ºEF",
-    2640
+    2636
    ],
    [
     "7ºEF",
@@ -2340,11 +2340,11 @@
    ],
    [
     "8ºEF",
-    3831
+    3830
    ],
    [
     "9ºEF",
-    3586
+    3576
    ],
    [
     "ES",
@@ -2352,7 +2352,7 @@
    ],
    [
     "NFE",
-    827
+    825
    ]
   ]
  }
