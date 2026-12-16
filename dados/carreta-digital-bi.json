@@ -2,16 +2,16 @@
  "versao": 1,
  "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
  "ref": "03/12/2026",
- "atualizado_em": "08/12/2026",
- "extraido_em": "2026-12-08T18:39:45-03:00",
- "hash": "01beee122969bf9d6d34fc156f2c7b8eb195f6b534aaf4319d7e1feea49edc61",
+ "atualizado_em": "16/12/2026",
+ "extraido_em": "2026-12-16T16:44:51-03:00",
+ "hash": "18996bd47b303f0e5e4cb9cce63a08e96f10ddf4ee282572832453feefbea978",
  "avisos": [
   "por_idade: 'int' object has no attribute 'replace'"
  ],
  "dados": {
   "totais": {
    "alunos_formados": 25440,
-   "alunos_distintos": 23437,
+   "alunos_distintos": 23435,
    "estados": 10,
    "municipios_bi": 34,
    "escolas": 145,
@@ -2352,7 +2352,7 @@
    ],
    [
     "NFE",
-    825
+    827
    ]
   ]
  }
