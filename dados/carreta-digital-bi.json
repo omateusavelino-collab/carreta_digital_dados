@@ -2,16 +2,16 @@
  "versao": 1,
  "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
  "ref": "03/12/2026",
- "atualizado_em": "16/12/2026",
- "extraido_em": "2026-12-16T16:44:51-03:00",
- "hash": "18996bd47b303f0e5e4cb9cce63a08e96f10ddf4ee282572832453feefbea978",
+ "atualizado_em": "17/12/2026",
+ "extraido_em": "2026-12-17T13:11:12-03:00",
+ "hash": "9f1c506a209952942e7746c08e533ccbde918c08d4b080c86c0002f64a5eec75",
  "avisos": [
   "por_idade: 'int' object has no attribute 'replace'"
  ],
  "dados": {
   "totais": {
-   "alunos_formados": 25440,
-   "alunos_distintos": 23435,
+   "alunos_formados": 25066,
+   "alunos_distintos": 23295,
    "estados": 10,
    "municipios_bi": 34,
    "escolas": 145,
@@ -20,39 +20,39 @@
   "por_estado": [
    [
     "Maranhão",
-    5543
+    5513
    ],
    [
     "Mato Grosso do Sul",
-    4510
+    4374
    ],
    [
     "Pernambuco",
-    4029
+    3988
    ],
    [
     "Rio Grande do Sul",
-    3292
+    3288
    ],
    [
     "Roraima",
-    2954
+    2881
    ],
    [
     "Distrito Federal",
-    2779
+    2775
    ],
    [
     "Rio de Janeiro",
-    1452
+    1369
    ],
    [
     "Santa Catarina",
-    464
+    462
    ],
    [
     "Paraíba",
-    352
+    351
    ],
    [
     "Piauí",
@@ -62,49 +62,49 @@
   "por_regiao": [
    [
     "Nordeste",
-    9989
+    9917
    ],
    [
     "Centro-Oeste",
-    7289
+    7149
    ],
    [
     "Sul",
-    3756
+    3750
    ],
    [
     "Norte",
-    2954
+    2881
    ],
    [
     "Sudeste",
-    1452
+    1369
    ]
   ],
   "por_curso": [
    [
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    8542
+    8464
    ],
    [
     "Robótica",
-    6611
+    6505
    ],
    [
     "Manutenção de Celulares",
-    5538
+    5490
    ],
    [
     "Desenvolvimento de Jogos",
-    3634
+    3513
    ],
    [
     "Programação",
-    922
+    903
    ],
    [
     "Impressão 3D",
-    129
+    127
    ],
    [
     "Informática Básica",
@@ -128,14 +128,14 @@
     "Asa Norte",
     "CASA DE ISMAEL",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    127
+    126
    ],
    [
     "Distrito Federal",
     "Asa Norte",
     "CASA DE ISMAEL",
     "Robótica",
-    46
+    45
    ],
    [
     "Distrito Federal",
@@ -170,7 +170,7 @@
     "Asa Norte",
     "GISNO",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    70
+    69
    ],
    [
     "Distrito Federal",
@@ -303,7 +303,7 @@
     "Recanto das Emas",
     "CENTRO DE ENSINO FUNDAMENTAL 101",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    155
+    154
    ],
    [
     "Distrito Federal",
@@ -408,21 +408,21 @@
     "Codó",
     "COLÉGIO MILITAR 2 DE JULHO NAGIB BUZAR",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    76
+    75
    ],
    [
     "Maranhão",
     "Codó",
     "COLÉGIO MILITAR 2 DE JULHO NAGIB BUZAR",
     "Robótica",
-    460
+    459
    ],
    [
     "Maranhão",
     "Codó",
     "EM RENÊ BAYMA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    59
+    58
    ],
    [
     "Maranhão",
@@ -506,7 +506,7 @@
     "Santa Inês",
     "BANDEIRA TRIBUZZI",
     "Robótica",
-    58
+    57
    ],
    [
     "Maranhão",
@@ -527,7 +527,7 @@
     "Santa Inês",
     "CMT JOÃO PAULO II",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    31
+    30
    ],
    [
     "Maranhão",
@@ -765,7 +765,7 @@
     "São Luís",
     "CEM RIBEIRO DO AMARAL",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    32
+    31
    ],
    [
     "Maranhão",
@@ -786,7 +786,7 @@
     "São Luís",
     "CENTRO EDUCA MAIS CÔNEGO RIBAMAR CARVALHO",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    205
+    203
    ],
    [
     "Maranhão",
@@ -800,7 +800,7 @@
     "São Luís",
     "EDUCA MAIS MARGARIDA PIRES LEAL",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    412
+    411
    ],
    [
     "Maranhão",
@@ -835,14 +835,14 @@
     "São Luís",
     "I.P. SÃO LUIS COHAB",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    127
+    115
    ],
    [
     "Maranhão",
     "São Luís",
     "I.P. SÃO LUIS COHAB",
     "Robótica",
-    209
+    200
    ],
    [
     "Maranhão",
@@ -912,14 +912,14 @@
     "Amambai",
     "ESCOLA MUNICIPAL POLO INDÍGENA MBO'EROY GUARANI KAIOWA",
     "Manutenção de Celulares",
-    51
+    50
    ],
    [
     "Mato Grosso do Sul",
     "Amambai",
     "ESCOLA MUNICIPAL POLO INDÍGENA MBO'EROY GUARANI KAIOWA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    56
+    55
    ],
    [
     "Mato Grosso do Sul",
@@ -933,14 +933,14 @@
     "Amambai",
     "ESCOLA MUNICIPAL TUPÃ NANDEVA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    68
+    66
    ],
    [
     "Mato Grosso do Sul",
     "Amambai",
     "ESCOLA MUNICIPAL TUPÃ NANDEVA",
     "Robótica",
-    94
+    87
    ],
    [
     "Mato Grosso do Sul",
@@ -954,7 +954,7 @@
     "Amambai",
     "ESCOLA NOVO HORIZONTE",
     "Robótica",
-    46
+    44
    ],
    [
     "Mato Grosso do Sul",
@@ -1045,7 +1045,7 @@
     "Campo Grande",
     "EM PROFESSORA ARLENE MARQUES ALMEIDA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    120
+    119
    ],
    [
     "Mato Grosso do Sul",
@@ -1059,14 +1059,14 @@
     "Campo Grande",
     "EM. DR. EDUARDO OLIMPIO MACHADO",
     "Desenvolvimento de Jogos",
-    402
+    361
    ],
    [
     "Mato Grosso do Sul",
     "Campo Grande",
     "EM. DR. EDUARDO OLIMPIO MACHADO",
     "Robótica",
-    617
+    542
    ],
    [
     "Mato Grosso do Sul",
@@ -1087,14 +1087,14 @@
     "Campo Grande",
     "INSTITUTO MIRIM",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    176
+    173
    ],
    [
     "Mato Grosso do Sul",
     "Campo Grande",
     "INSTITUTO MIRIM",
     "Robótica",
-    120
+    119
    ],
    [
     "Mato Grosso do Sul",
@@ -1108,14 +1108,14 @@
     "Campo Grande",
     "SESC LAGEADO",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    79
+    78
    ],
    [
     "Mato Grosso do Sul",
     "Campo Grande",
     "SESC LAGEADO",
     "Robótica",
-    118
+    117
    ],
    [
     "Mato Grosso do Sul",
@@ -1178,7 +1178,7 @@
     "Barra de Santana",
     "EMEB PROFESSORA MARIA SANTINA DA COSTA GONÇALVES",
     "Robótica",
-    74
+    73
    ],
    [
     "Paraíba",
@@ -1248,7 +1248,7 @@
     "Petrolina",
     "EREM ANTÔNIO CASSIMIRO",
     "Robótica",
-    89
+    88
    ],
    [
     "Pernambuco",
@@ -1311,7 +1311,7 @@
     "Petrolina",
     "SESI",
     "Desenvolvimento de Jogos",
-    67
+    66
    ],
    [
     "Pernambuco",
@@ -1339,21 +1339,21 @@
     "Petrolina",
     "SESI",
     "Programação",
-    27
+    26
    ],
    [
     "Pernambuco",
     "Petrolina",
     "UNIVASF CAMPUS PETROLINA",
     "Desenvolvimento de Jogos",
-    74
+    72
    ],
    [
     "Pernambuco",
     "Petrolina",
     "UNIVASF CAMPUS PETROLINA",
     "Impressão 3D",
-    121
+    119
    ],
    [
     "Pernambuco",
@@ -1367,7 +1367,7 @@
     "Petrolina",
     "UNIVASF CAMPUS PETROLINA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    33
+    32
    ],
    [
     "Pernambuco",
@@ -1381,7 +1381,7 @@
     "Petrolina",
     "UNIVASF CAMPUS PETROLINA",
     "Robótica",
-    43
+    42
    ],
    [
     "Pernambuco",
@@ -1458,7 +1458,7 @@
     "Recife",
     "EREM ALBERTO TORRES",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    160
+    129
    ],
    [
     "Pernambuco",
@@ -1542,7 +1542,7 @@
     "Recife",
     "EREM TRAJANO DE MENDONÇA",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    148
+    147
    ],
    [
     "Pernambuco",
@@ -1759,7 +1759,7 @@
     "Canoas",
     "EMEF PROF. THIAGO WURTH",
     "Desenvolvimento de Jogos",
-    54
+    53
    ],
    [
     "Rio Grande do Sul",
@@ -1773,14 +1773,14 @@
     "Canoas",
     "EMEF PROF. THIAGO WURTH",
     "Robótica",
-    53
+    52
    ],
    [
     "Rio Grande do Sul",
     "Canoas",
     "EMEF PROFESSORA ODETTE YOLANDA OLIVEIRA FREITAS",
     "Desenvolvimento de Jogos",
-    105
+    104
    ],
    [
     "Rio Grande do Sul",
@@ -1850,7 +1850,7 @@
     "Canoas",
     "JOÃO PAULO I",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    103
+    102
    ],
    [
     "Rio Grande do Sul",
@@ -2088,28 +2088,28 @@
     "Nova Iguaçu",
     "EM MONTEIRO LOBATO",
     "Desenvolvimento de Jogos",
-    114
+    90
    ],
    [
     "Rio de Janeiro",
     "Nova Iguaçu",
     "EM MONTEIRO LOBATO",
     "Manutenção de Celulares",
-    114
+    90
    ],
    [
     "Rio de Janeiro",
     "Nova Iguaçu",
     "EM MONTEIRO LOBATO",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    118
+    117
    ],
    [
     "Rio de Janeiro",
     "Nova Iguaçu",
     "EM MONTEIRO LOBATO",
     "Robótica",
-    118
+    117
    ],
    [
     "Rio de Janeiro",
@@ -2123,7 +2123,7 @@
     "Paracambi",
     "COMUNIDADE",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    148
+    147
    ],
    [
     "Rio de Janeiro",
@@ -2165,49 +2165,49 @@
     "Queimados",
     "EM ESCOLA METODISTA DE QUEIMADOS",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
-    113
+    101
    ],
    [
     "Rio de Janeiro",
     "Queimados",
     "EM ESCOLA METODISTA DE QUEIMADOS",
     "Programação",
-    208
+    191
    ],
    [
     "Rio de Janeiro",
     "Queimados",
     "EM ESCOLA METODISTA DE QUEIMADOS",
     "Robótica",
-    111
+    108
    ],
    [
     "Roraima",
     "Boa Vista",
     "COLÉGIO ESTADUAL MILITARIZADO DR. LUIZ RITTLER BRITO DE LUCENA",
     "Desenvolvimento de Jogos",
-    942
+    920
    ],
    [
     "Roraima",
     "Boa Vista",
     "COLÉGIO ESTADUAL MILITARIZADO DR. LUIZ RITTLER BRITO DE LUCENA",
     "Manutenção de Celulares",
-    1062
+    1041
    ],
    [
     "Roraima",
     "Boa Vista",
     "ESCOLA ESTADUAL MONTEIRO LOBATO",
     "Desenvolvimento de Jogos",
-    277
+    249
    ],
    [
     "Roraima",
     "Boa Vista",
     "ESCOLA ESTADUAL MONTEIRO LOBATO",
     "Manutenção de Celulares",
-    256
+    254
    ],
    [
     "Roraima",
@@ -2228,7 +2228,7 @@
     "Florianópolis",
     "SAPIENS PARQUE",
     "Desenvolvimento de Jogos",
-    72
+    71
    ],
    [
     "Santa Catarina",
@@ -2249,7 +2249,7 @@
     "Florianópolis",
     "SAPIENS PARQUE",
     "Programação",
-    182
+    181
    ],
    [
     "Santa Catarina",
@@ -2262,97 +2262,97 @@
   "por_sexo": [
    [
     "Masculino",
-    13465
+    13247
    ],
    [
     "Feminino",
-    11338
+    11188
    ],
    [
     "Prefiro não responder",
-    379
+    375
    ]
   ],
   "por_raca": [
    [
     "Parda",
-    11644
+    11475
    ],
    [
     "Branca",
-    7183
+    7066
    ],
    [
     "Preta",
-    3138
+    3093
    ],
    [
     "Prefiro não responder",
-    1354
+    1328
    ],
    [
     "Raça/Etnia Indígena",
-    881
+    874
    ],
    [
     "Amarela",
-    532
+    526
    ]
   ],
   "por_pcd": [
    [
     "Não",
-    17942
+    17623
    ],
    [
     "Prefiro não responder",
-    1553
+    1530
    ],
    [
     "Sim",
-    715
+    700
    ]
   ],
   "por_serie": [
    [
     "1ºEM",
-    3767
+    3702
    ],
    [
     "2ºEM",
-    3390
+    3309
    ],
    [
     "3ºEM",
-    1438
+    1423
    ],
    [
     "5ºEF",
-    530
+    527
    ],
    [
     "6ºEF",
-    2636
+    2557
    ],
    [
     "7ºEF",
-    3471
+    3453
    ],
    [
     "8ºEF",
-    3830
+    3785
    ],
    [
     "9ºEF",
-    3576
+    3527
    ],
    [
     "ES",
-    406
+    403
    ],
    [
     "NFE",
-    827
+    823
    ]
   ]
  }
