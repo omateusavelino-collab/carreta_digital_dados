@@ -2,9 +2,9 @@
  "versao": 1,
  "fonte": "Painel de Monitoramento - Carreta Digital (RBCIP / Looker Studio)",
  "ref": "03/12/2026",
- "atualizado_em": "17/12/2026",
- "extraido_em": "2026-12-17T13:11:12-03:00",
- "hash": "9f1c506a209952942e7746c08e533ccbde918c08d4b080c86c0002f64a5eec75",
+ "atualizado_em": "18/12/2026",
+ "extraido_em": "2026-12-18T13:00:14-03:00",
+ "hash": "240744a97ea8ded387a81bc0fa3c664c50f6ac65149b1ee1ddc51e9befb57824",
  "avisos": [
   "por_idade: 'int' object has no attribute 'replace'"
  ],
@@ -252,14 +252,14 @@
    [
     "Distrito Federal",
     "Itapoã",
-    "CED 01 ITAPÕA",
+    "CED 01 ITAPOÃ",
     "Manutenção de Celulares",
     31
    ],
    [
     "Distrito Federal",
     "Itapoã",
-    "CED 01 ITAPÕA",
+    "CED 01 ITAPOÃ",
     "Montagem e Configuração de Computadores de Alto Desempenho (PC GAMER)",
     35
    ],
